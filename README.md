@@ -40,4 +40,7 @@ The orange and ivory loops belong to a single trajectory in the Lorenz system. A
 
 ---
 
-<sub>I test only in my own labs, CTFs, and authorized environments. &nbsp; · &nbsp; <a href="./README.pt-BR.md">Português</a></sub>
+<p>
+  <a href="https://bugcrowd.com/h/Atracton">Bugcrowd</a> &nbsp; · &nbsp; <a href="https://hackerone.com/atracton?type=user">HackerOne</a> &nbsp; · &nbsp; <a href="./README.pt-BR.md">Português</a><br>
+  <sub>I test only in my own labs, CTFs, and authorized environments.</sub>
+</p>

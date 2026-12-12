@@ -40,4 +40,7 @@ O traço laranja e o marfim fazem parte de uma só trajetória no sistema de Lor
 
 ---
 
-<sub>Faço testes apenas em laboratórios próprios, CTFs e ambientes autorizados. &nbsp; · &nbsp; <a href="./README.md">English</a></sub>
+<p>
+  <a href="https://bugcrowd.com/h/Atracton">Bugcrowd</a> &nbsp; · &nbsp; <a href="https://hackerone.com/atracton?type=user">HackerOne</a> &nbsp; · &nbsp; <a href="./README.md">English</a><br>
+  <sub>Faço testes apenas em laboratórios próprios, CTFs e ambientes autorizados.</sub>
+</p>
