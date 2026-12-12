@@ -1,155 +1,43 @@
-<div align="center">
+<p>
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/cover-narrow.svg">
+    <img src="./assets/cover.svg" width="100%" alt="ATRACTØN — Security research and adversarial engineering">
+  </picture>
+</p>
 
-# ATRACTØN
+**I study how systems behave when assumptions fail.**<br>
+I compare two runs that should match, find the first difference, and document what caused it.
 
-### Security Research · Offensive Security · Adversarial Engineering
+### <img src="./assets/slashes.svg" width="26" height="16" alt=""> Research questions
 
-<sub>
-Exploring attack surfaces, trust boundaries, system behavior and controlled exploitation.
-</sub>
+<p>
+  <img align="right" width="90" src="./assets/boundary.svg" alt="">
+  <strong>Web security</strong><br>
+  What stops one user from reading another user’s records?<br>
+  <code>Burp Suite</code> <code>Wireshark</code> <code>Nmap</code>
+</p>
 
-<br>
+<p>
+  <img align="right" width="90" src="./assets/memory.svg" alt="">
+  <strong>Linux &amp; reverse engineering</strong><br>
+  Why did the same binary take a different branch on the second run?<br>
+  <code>Linux</code> <code>GDB</code> <code>Bash</code>
+</p>
 
-`observe` · `break` · `understand` · `document`
+<p>
+  <img align="right" width="90" src="./assets/lab.svg" alt="">
+  <strong>Reproducible labs</strong><br>
+  What’s the smallest setup that still reproduces the failure?<br>
+  <code>Python</code> <code>Docker</code> <code>Git</code>
+</p>
 
-</div>
+<details>
+<summary><strong>Behind the cover</strong></summary>
 
----
+The orange and ivory loops belong to a single trajectory in the Lorenz system. A tiny change in the starting point can lead to a very different path. It’s a reminder to record the initial conditions of each experiment.
 
-## `/about`
-
-I study how systems behave when assumptions fail.
-
-My work focuses on understanding attack surfaces, identifying weak trust boundaries, reproducing vulnerabilities and building controlled environments for security research.
-
-Most of the material published here comes from:
-
-- purpose-built security labs
-- CTF environments
-- systems I own
-- authorized testing environments
-- technical experiments and research
-
-The objective is not simply exploitation.
-
-It is understanding **why something breaks**, **how it can be reproduced**, and **how the underlying system behaves**.
-
----
-
-## `/research`
-
-```text
-WEB SECURITY
-├── attack surface analysis
-├── authentication & authorization
-├── application behavior
-└── vulnerability research
-
-SYSTEMS
-├── Linux internals
-├── process & memory analysis
-├── networking
-└── reverse engineering
-
-ENGINEERING
-├── security automation
-├── reproducible labs
-├── research tooling
-└── technical documentation
-```
+</details>
 
 ---
 
-## `/current-focus`
-
-```bash
-$ whoami
-security researcher
-
-$ cat current_focus.txt
-
-[+] Vulnerability research
-[+] Web security
-[+] Linux environments
-[+] Network analysis
-[+] Reverse engineering
-[+] Security automation
-[+] Reproducible offensive-security labs
-```
-
----
-
-## `/toolchain`
-
-### Languages & Automation
-
-`Python` · `Bash`
-
-### Systems
-
-`Linux` · `Docker` · `Git`
-
-### Security
-
-`Burp Suite` · `Nmap` · `Wireshark`
-
-### Low Level / Debugging
-
-`GDB`
-
----
-
-## `/projects`
-
-| Area | Description | Status |
-|---|---|:---:|
-| **Research** | Vulnerability analysis and technical experiments | `building` |
-| **Labs** | Reproducible offensive-security environments | `building` |
-| **Tools** | Small utilities for research and automation | `building` |
-| **Write-ups** | Technical notes, labs and CTF research | `building` |
-
----
-
-## `/method`
-
-```text
-01. OBSERVE
-      ↓
-02. MAP THE ATTACK SURFACE
-      ↓
-03. FORM A HYPOTHESIS
-      ↓
-04. TEST
-      ↓
-05. REPRODUCE
-      ↓
-06. UNDERSTAND THE ROOT CAUSE
-      ↓
-07. DOCUMENT
-```
-
----
-
-## `/principles`
-
-```text
-research > noise
-understanding > tool dependency
-reproduction > assumptions
-documentation > memory
-```
-
----
-
-<div align="center">
-
-### ATRACTØN
-
-`security research // offensive engineering // system exploration`
-
-<sub>
-Everything published here is intended for educational research,
-controlled environments and authorized security testing.
-</sub>
-
-</div>
+<sub>I test only in my own labs, CTFs, and authorized environments. &nbsp; · &nbsp; <a href="./README.pt-BR.md">Português</a></sub>
