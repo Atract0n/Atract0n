@@ -8,6 +8,12 @@
 **Estudo como os sistemas se comportam quando uma premissa falha.**<br>
 Comparo duas execuções que deveriam ser iguais, encontro a primeira diferença e documento a causa.
 
+### <img src="./assets/slashes.svg" width="26" height="16" alt=""> Projeto em destaque
+
+**[Retestbook](https://github.com/Atract0n/retestbook)** &nbsp; · &nbsp; `Python` `SQLite` `MIT`<br>
+Compare rodadas de pentest, confira evidências e acompanhe correções em um caderno offline para o terminal.<br>
+[Abrir a demonstração](https://github.com/Atract0n/retestbook/blob/main/README.pt-BR.md#experimente-uma-rodada) &nbsp; · &nbsp; [Ver relatório de exemplo](https://github.com/Atract0n/retestbook/blob/main/docs/exemplo.md)
+
 ### <img src="./assets/slashes.svg" width="26" height="16" alt=""> Perguntas de pesquisa
 
 <p>

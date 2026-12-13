@@ -8,6 +8,12 @@
 **I study how systems behave when assumptions fail.**<br>
 I compare two runs that should match, find the first difference, and document what caused it.
 
+### <img src="./assets/slashes.svg" width="26" height="16" alt=""> Featured project
+
+**[Retestbook](https://github.com/Atract0n/retestbook)** &nbsp; · &nbsp; `Python` `SQLite` `MIT`<br>
+Compare pentest rounds, verify evidence and track fixes in an offline terminal notebook.<br>
+[Try the demo](https://github.com/Atract0n/retestbook#try-a-round) &nbsp; · &nbsp; [See an example report](https://github.com/Atract0n/retestbook/blob/main/docs/example.md)
+
 ### <img src="./assets/slashes.svg" width="26" height="16" alt=""> Research questions
 
 <p>
